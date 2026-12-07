@@ -19,8 +19,8 @@ const MovieDetailPage = () => {
         <div className="order-3 lg:order-1 col-span-12 lg:col-span-8">
           <div>
             <h1>Harry Potter and the Deathly Hallows: Part 2</h1>
-            <div className="pt-6.25">
-              <ul className="block space-y-2.5">
+            <div className="pt-3">
+              <ul className="block space-y-1">
                 <li>
                   <p>Ano: 2011</p>
                 </li>
@@ -33,9 +33,9 @@ const MovieDetailPage = () => {
               </ul>
             </div>
           </div>
-          <div className="pt-20 lg:pt-24">
+          <div className="pt-20 lg:pt-20">
             <h3>Avaliações</h3>
-            <ul className="flex flex-col lg:flex-row items-start space-y-10 lg:space-y-0 lg:gap-25 pt-8">
+            <ul className="flex flex-col lg:flex-row items-start space-y-10 lg:space-y-0 lg:gap-25 pt-4">
               <li>
                 <Avaliacao nome="Internet Movie Database" nota="8.1/10" />
               </li>
