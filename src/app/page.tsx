@@ -21,7 +21,7 @@ export default function Home() {
           <ul className="block">
             <li>
               <Link
-                href="hary"
+                href="/movies/hary"
                 className="block text-foreground p-2 bg-white hover:text-white hover:bg-gray transition-colors duration-300"
               >
                 Harry Potter and the Deathly Hallows: Part 2 (2011)
