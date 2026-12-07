@@ -16,6 +16,18 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  allowedDevOrigins: ["127.0.0.1", "localhost"],
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "m.media-amazon.com",
+        port: "",
+        pathname: "/images/**",
+        search: "",
+      },
+    ],
+  },
 };
 
 export default nextConfig;
