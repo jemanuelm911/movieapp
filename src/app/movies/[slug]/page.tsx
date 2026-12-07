@@ -28,6 +28,7 @@ export default async function MovieDetailPage({
 
     if (
       !data ||
+      data.imdbID === undefined ||
       (Array.isArray(data) && data.length === 0) ||
       (typeof data === "object" && Object.keys(data).length === 0)
     ) {

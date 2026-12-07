@@ -36,6 +36,7 @@ export async function fecthMovieDetail(params: {
     .then((data) => {
       if (
         !data ||
+        data.Response === "False" ||
         (Array.isArray(data) && data.length === 0) ||
         (typeof data === "object" && Object.keys(data).length === 0)
       ) {
