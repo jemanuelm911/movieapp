@@ -19,10 +19,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="pt" className={`${poppins.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col">
-        <Container>
+      <body>
+        <Container className="flex flex-col min-h-screen">
           <Header />
-          {children}
+          <div className="flex-1">{children}</div>
           <Footer />
         </Container>
       </body>
