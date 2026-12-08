@@ -5,7 +5,7 @@ type AvaliacaoType = {
 
 const Avaliacao = ({ nome, nota }: AvaliacaoType) => {
   return (
-    <div className="text-left lg:text-center">
+    <div className="text-center">
       <h4 className="text-[19px] lg:text-[24px] medium pb-3">{nome}</h4>
       <div className="text-[19px] lg:text-[24px] medium text-theme">{nota}</div>
     </div>

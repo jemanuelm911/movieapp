@@ -38,23 +38,33 @@ export default async function MovieContent({
         <section className="grid grid-cols-12 pt-15">
           <div className="order-2 lg:order-1 col-span-12 lg:col-span-8">
             <div>
-              {data.title && <h1>{data.title}</h1>}
+              {data.title && (
+                <h1 className="text-center lg:text-left">{data.title}</h1>
+              )}
               {(data.year || data.actors || data.actors) && (
                 <div className="pt-3">
-                  <ul className="block space-y-1">
+                  <ul className="block space-y-1 text-center lg:text-left">
                     {data.year && (
                       <li>
-                        <p>Ano: {data.year}</p>
+                        <p>
+                          <span className="font-medium">Ano:</span> {data.year}
+                        </p>
                       </li>
                     )}
                     {data.runtime && (
                       <li>
-                        <p>Tempo: {data.runtime}</p>
+                        <p>
+                          <span className="font-medium">Tempo:</span>{" "}
+                          {data.runtime}
+                        </p>
                       </li>
                     )}
                     {data.actors && (
                       <li>
-                        <p>Atores: {data.actors}</p>
+                        <p>
+                          <span className="font-medium">Atores:</span>{" "}
+                          {data.actors}
+                        </p>
                       </li>
                     )}
                   </ul>
@@ -63,8 +73,8 @@ export default async function MovieContent({
             </div>
             {data.ratings && data.ratings.length > 0 && (
               <div className="pt-20 lg:pt-20">
-                <h3>Avaliações</h3>
-                <ul className="flex flex-col lg:flex-row items-start space-y-10 lg:space-y-0 lg:gap-25 pt-4">
+                <h3 className="text-center lg:text-left">Avaliações</h3>
+                <ul className="flex flex-col lg:flex-row lg:items-start space-y-10 lg:space-y-0 lg:gap-25 pt-4">
                   {data.ratings.map((item, index) => (
                     <li key={index}>
                       <Avaliacao nome={item.Source} nota={item.Value} />
@@ -83,6 +93,7 @@ export default async function MovieContent({
                   width={280}
                   height={280}
                   className="rounded-3xl mx-auto lg:mr-0"
+                  loading="lazy"
                 />
               </div>
             </>
