@@ -1,4 +1,5 @@
 import MovieContent from "@/components/detail/MovieContent";
+import Loading from "@/components/ui/Loading";
 import { Metadata } from "next";
 import { Suspense } from "react";
 
@@ -13,7 +14,7 @@ export default function MovieDetailPage({
   params: Promise<{ slug: string }>;
 }) {
   return (
-    <Suspense fallback={<p>A carregar filme...</p>}>
+    <Suspense fallback={<Loading />}>
       <MovieContent params={params} />
     </Suspense>
   );

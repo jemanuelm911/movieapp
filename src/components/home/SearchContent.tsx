@@ -5,6 +5,7 @@ import { MovieSearchType } from "@/shared/types/MovieType";
 import { Search } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import Loading from "../ui/Loading";
 
 export default function search() {
   const [query, setQuery] = useState("");
@@ -92,7 +93,7 @@ export default function search() {
 
       {loading && (
         <div className="text-center m-4">
-          <small>A procurar ...</small>
+          <Loading classCss="justify-center" />
         </div>
       )}
 
