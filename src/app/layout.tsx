@@ -4,6 +4,7 @@ import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import Container from "@/components/layout/Container";
+import { ThemeProvider } from "@/components/provider/ThemeProvider";
 
 const poppins = Poppins({
   variable: "--font-poppins",
@@ -18,13 +19,24 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="pt" className={`${poppins.variable} h-full antialiased`}>
+    <html
+      lang="pt"
+      suppressHydrationWarning
+      className={`${poppins.variable} h-full antialiased`}
+    >
       <body>
-        <Container className="flex flex-col min-h-screen">
-          <Header />
-          <main className="flex-1">{children}</main>
-          <Footer />
-        </Container>
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="system" //iniciar com o tema predefinido do utilizador
+          enableSystem
+          disableTransitionOnChange
+        >
+          <Container className="flex flex-col min-h-screen">
+            <Header />
+            <main className="flex-1">{children}</main>
+            <Footer />
+          </Container>
+        </ThemeProvider>
       </body>
     </html>
   );
