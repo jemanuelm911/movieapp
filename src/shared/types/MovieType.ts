@@ -32,7 +32,7 @@ type RatingMovie = {
   Value: string;
 };
 
-//TRATAR OS MEUS DADOS INTERNOS
+//FILME TRATAR OS MEUS DADOS INTERNOS
 export type MovieInternalType = {
   imdbID: string;
   title: string;
@@ -41,4 +41,13 @@ export type MovieInternalType = {
   actors: string;
   ratings: RatingMovie[];
   poster: string;
+};
+
+//FILME DA PESQUISA
+export type MovieSearchType = {
+  Title: string;
+  Year: string;
+  imdbID: string;
+  Type?: string;
+  Poster?: string;
 };
