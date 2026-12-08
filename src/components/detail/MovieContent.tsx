@@ -36,7 +36,7 @@ export default async function MovieContent({
           <Button text="Voltar" href="/" icon={ChevronLeft} />
         </section>
         <section className="grid grid-cols-12 pt-15">
-          <div className="order-3 lg:order-1 col-span-12 lg:col-span-8">
+          <div className="order-2 lg:order-1 col-span-12 lg:col-span-8">
             <div>
               {data.title && <h1>{data.title}</h1>}
               {(data.year || data.actors || data.actors) && (
@@ -76,14 +76,13 @@ export default async function MovieContent({
           </div>
           {data.poster && (
             <>
-              <div className="order-2 col-span-1"></div>
-              <div className="order-1 lg:order-3 col-span-12 lg:col-span-3 pb-10 lg:pb-0">
+              <div className="order-1 lg:order-2 col-span-12 lg:col-span-4 pb-10 lg:pb-0">
                 <Image
                   src={data.poster}
                   alt={data.title}
-                  width={400}
-                  height={400}
-                  className="rounded-3xl mx-auto"
+                  width={280}
+                  height={280}
+                  className="rounded-3xl mx-auto lg:mr-0"
                 />
               </div>
             </>
