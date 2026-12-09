@@ -4,7 +4,7 @@ import { Metadata } from "next";
 import { Suspense } from "react";
 
 export const metadata: Metadata = {
-  title: "NOME FILME - DATA COLAB",
+  title: "Movie App - DATA COLAB",
   description: "Frontend Challenge - DATA COLAB",
 };
 

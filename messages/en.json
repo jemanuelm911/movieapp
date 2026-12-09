@@ -1,0 +1,20 @@
+{
+  "HomePage": {
+    "title": "What movie are you looking for?",
+    "search": "Enter the name of the movie",
+    "process": "Process ...",
+    "no_results": "No results for"
+  },
+  "DetailMovie": {
+    "year": "Year",
+    "time": "Time",
+    "actors": "Actors",
+    "reviews": "Reviews"
+  },
+  "Website": {
+    "terms": "Terms and Conditions",
+    "cookies": "Cookie Policy",
+    "back": "Back",
+    "404": "Page not found!"
+  }
+}

@@ -6,12 +6,15 @@ import { Search } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import Loading from "../ui/Loading";
+import { useTranslations } from "next-intl";
 
 export default function search() {
   const [query, setQuery] = useState("");
   const [results, setResults] = useState<MovieSearchType[]>([]);
   const [loading, setLoading] = useState(false);
   const [showNoResults, setShowNoResults] = useState(false);
+
+  const t = useTranslations("HomePage");
 
   useEffect(() => {
     //Limpar os espacos inicio e fim
@@ -64,7 +67,7 @@ export default function search() {
           type="text"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="Introduza o nome do filme"
+          placeholder={t("search")}
           className=" border border-gray focus:outline-none py-6 px-8.25 rounded-[35px] w-full block"
         />
         <Search
@@ -100,7 +103,7 @@ export default function search() {
       {showNoResults && loading === false && (
         <div className="text-center m-4">
           <small>
-            Sem resultados para:{" "}
+            {t("no_results")}:{" "}
             <span className="font-medium">{query.trim()}</span>
           </small>
         </div>

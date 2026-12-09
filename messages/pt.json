@@ -1,0 +1,20 @@
+{
+  "HomePage": {
+    "title": "Que filme procura?",
+    "search": "Introduza o nome do filme",
+    "process": "Processar ...",
+    "no_results": "Sem resultados para"
+  },
+  "DetailMovie": {
+    "year": "Ano",
+    "time": "Tempo",
+    "actors": "Atores",
+    "reviews": "Avaliações"
+  },
+  "Website": {
+    "terms": "Termos e Condições",
+    "cookies": "Política de Cookies",
+    "back": "Voltar",
+    "404": "Página não encontrada!"
+  }
+}

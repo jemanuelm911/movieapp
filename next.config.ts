@@ -1,12 +1,13 @@
 import type { NextConfig } from "next";
+import createNextIntlPlugin from "next-intl/plugin";
 
 const nextConfig: NextConfig = {
   /* config options here */
   experimental: {
     agentFeedback: true,
   },
-  cacheComponents: true,
-  partialPrefetching: true,
+  cacheComponents: false, //Coloquei "false" devido ás linguas. pois necessito de montar o html consuante o cookie da lingua
+  partialPrefetching: false, //Coloquei "false" devido ás linguas. pois necessito de montar o html consuante o cookie da lingua
   reactCompiler: true,
   turbopack: {
     rules: {
@@ -30,4 +31,5 @@ const nextConfig: NextConfig = {
   },
 };
 
-export default nextConfig;
+const withNextIntl = createNextIntlPlugin();
+export default withNextIntl(nextConfig);
