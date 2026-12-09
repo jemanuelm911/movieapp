@@ -1,36 +1,157 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎬 Movie App
 
-## Getting Started
+Aplicação web de pesquisa e consulta de filmes, desenvolvida no âmbito de um **Frontend Challenge**. O objetivo é proporcionar uma experiência intuitiva e responsiva, permitindo aos utilizadores pesquisar filmes e consultar informações detalhadas sobre cada título.
 
-First, run the development server:
+## 🎨 Design
+
+O design da aplicação tem como referência o protótipo disponibilizado no Figma.
+
+[Figma – Movie App](https://www.figma.com/design/wOKx8dlosYdbcwZJq5x7rc/Movie-App?node-id=0%3A1&t=FIMLbEMhX75piEIr-1)
+
+## 🚀 Funcionalidades
+
+### 1. Página Inicial
+
+- Campo de pesquisa de filmes.
+- Pesquisa de filmes através de uma API externa.
+- Apresentação dos resultados numa lista de filmes.
+- Navegação para a página de detalhe de cada filme.
+- Gestão dos diferentes estados da aplicação:
+  - **Empty State:** apresentação inicial, antes de qualquer pesquisa.
+  - **Loading State:** indicador visual durante o carregamento dos resultados.
+  - **Not Found:** mensagem informativa quando não são encontrados resultados.
+
+### 2. Página de Detalhe do Filme
+
+- Apresentação detalhada das informações do filme selecionado.
+- Consulta de informações através do identificador do filme.
+- Gestão dos diferentes estados:
+  - **Loading State:** indicador visual durante o carregamento dos dados.
+  - **Not Found:** apresentação de uma mensagem quando o filme não é encontrado.
+
+## 🛠️ Tecnologias
+
+O projeto utiliza as seguintes tecnologias:
+
+- **Next.js** – Framework React, com App Router.
+- **React** – Construção de interfaces de utilizador.
+- **TypeScript** – Tipagem estática e maior segurança no desenvolvimento.
+- **CSS / CSS Modules** – Estilização e organização dos estilos.
+- **OMDb API** – API externa para pesquisa e consulta de informações sobre filmes.
+
+## 🔌 API
+
+A aplicação utiliza a [OMDb API](https://www.omdbapi.com/) para obter os dados dos filmes.
+
+Para utilizar a API, é necessário gerar uma chave gratuita através do seguinte endereço:
+
+[Gerar API Key – OMDb](https://www.omdbapi.com/apikey.aspx)
+
+A chave deverá ser configurada através de uma variável de ambiente.
+
+## ⚙️ Instalação e configuração
+
+### Pré-requisitos
+
+- Node.js (versão LTS recomendada).
+- npm, yarn, pnpm ou bun.
+- Uma chave API da OMDb.
+
+### 1. Clonar o repositório
+
+```bash
+git clone <repository-url>
+```
+
+### 2. Aceder à pasta do projeto
+
+```bash
+cd movie-app
+```
+
+### 3. Instalar as dependências
+
+```bash
+npm install
+```
+
+### 4. Configurar as variáveis de ambiente
+
+Criar um ficheiro `.env.local` na raiz do projeto:
+
+```env
+OMDB_API_KEY=your_api_key
+```
+
+Substituir `your_api_key` pela chave obtida na OMDb API.
+
+**Nota:** Nunca disponibilizar ou expor chaves API privadas no código-fonte ou no repositório.
+
+### 5. Executar a aplicação
+
+Iniciar o servidor de desenvolvimento:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+A aplicação ficará disponível em:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+[http://localhost:3000](http://localhost:3000)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📁 Estrutura do projeto
 
-## Learn More
+A estrutura poderá seguir a organização abaixo:
 
-To learn more about Next.js, take a look at the following resources:
+```text
+movie-app/
+├── public/
+│   └── images/
+├── src/
+│   ├── app/
+│   │   ├── page.tsx
+│   │   ├── layout.tsx
+│   │   └── movies/
+│   │       └── [id]/
+│   │           └── page.tsx
+│   ├── components/
+│   ├── hooks/
+│   ├── services/
+│   ├── types/
+│   └── styles/
+├── .env.local
+├── .gitignore
+├── package.json
+├── tsconfig.json
+└── README.md
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## ✨ Melhorias e funcionalidades extra
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Para além dos requisitos principais, são valorizadas as seguintes melhorias:
 
-## Deploy on Vercel
+- **Responsive Design:** adaptação da interface a diferentes resoluções e dispositivos.
+- **Temas:** suporte para Light Mode e Dark Mode.
+- **Validações:** validação dos campos de pesquisa.
+- **Qualidade de Código:** utilização de ESLint e Prettier.
+- **TypeScript:** tipagem de componentes, funções e respostas da API.
+- **React Hooks:** utilização adequada de hooks para gestão de estado e efeitos.
+- **Animações:** loaders, spinners e transições suaves.
+- **Internacionalização:** suporte para múltiplos idiomas.
+- **Performance:** utilização de Server Components e renderização otimizada com Next.js.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🎯 Objetivo
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Este projeto foi desenvolvido com o objetivo de demonstrar competências em:
+
+- HTML, CSS e JavaScript.
+- React e Next.js.
+- Integração e consumo de REST APIs.
+- Gestão de estados e tratamento de erros.
+- Desenvolvimento de interfaces responsivas.
+- Implementação fiel de protótipos visuais.
+- Organização, manutenção e qualidade de código.
+
+---
+
+**Desenvolvido como parte de um Frontend Challenge.**
