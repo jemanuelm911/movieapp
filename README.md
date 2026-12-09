@@ -66,7 +66,7 @@ git clone <repository-url>
 ### 2. Aceder à pasta do projeto
 
 ```bash
-cd movie-app
+cd movieapp
 ```
 
 ### 3. Instalar as dependências
@@ -77,7 +77,7 @@ npm install
 
 ### 4. Configurar as variáveis de ambiente
 
-Criar um ficheiro `.env.local` na raiz do projeto:
+Criar um ficheiro `.env` na raiz do projeto:
 
 ```env
 OMDB_API_URL=url_api
