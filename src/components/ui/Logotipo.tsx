@@ -2,7 +2,11 @@ import Link from "next/link";
 
 const Logotipo = () => {
   return (
-    <Link href="/" className="inline-flex items-center gap-3 sm:gap-6" title="Movie APP">
+    <Link
+      href="/"
+      className="inline-flex items-center gap-3 sm:gap-6"
+      title="Movie APP"
+    >
       <span>
         <svg
           width="50"
@@ -19,7 +23,9 @@ const Logotipo = () => {
           />
         </svg>
       </span>
-      <span className="text-theme text-[22px] sm:text-[32px] lg:text-[40px] font-semibold">Movie APP</span>
+      <span className="text-theme text-[22px] sm:text-[32px] lg:text-[40px] font-semibold">
+        Movie APP
+      </span>
     </Link>
   );
 };

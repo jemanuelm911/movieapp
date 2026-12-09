@@ -7,6 +7,7 @@ import Container from "@/components/layout/Container";
 import { ThemeProvider } from "@/components/provider/ThemeProvider";
 import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getMessages } from "next-intl/server";
+import ProgressBarProviders from "@/components/provider/ProgressBarProvider";
 
 const poppins = Poppins({
   variable: "--font-poppins",
@@ -37,11 +38,13 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
             enableSystem
             disableTransitionOnChange
           >
-            <Container className="flex flex-col min-h-screen">
-              <Header />
-              <main className="flex-1">{children}</main>
-              <Footer />
-            </Container>
+            <ProgressBarProviders>
+              <Container className="flex flex-col min-h-screen">
+                <Header />
+                <main className="flex-1">{children}</main>
+                <Footer />
+              </Container>
+            </ProgressBarProviders>
           </ThemeProvider>
         </NextIntlClientProvider>
       </body>
