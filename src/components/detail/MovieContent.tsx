@@ -34,6 +34,15 @@ export default async function MovieContent({
     const t = await getTranslations("DetailMovie"); //expressoes
     const w = await getTranslations("Website"); //expressoes
 
+    //Por vezes a imagem retorna N/A ou vazio
+    const FALLBACK_IMG = "/img404.jpg";
+    const imgMovie =
+      !data.poster ||
+      data.poster.trim() === "" ||
+      data.poster.toUpperCase() === "N/A"
+        ? FALLBACK_IMG
+        : data.poster;
+
     return (
       <>
         <section>
@@ -93,12 +102,11 @@ export default async function MovieContent({
             <>
               <div className="order-1 lg:order-2 col-span-12 lg:col-span-4 pb-10 lg:pb-0">
                 <Image
-                  src={data.poster}
+                  src={imgMovie}
                   alt={data.title}
                   width={280}
                   height={280}
                   className="rounded-3xl mx-auto lg:mr-0"
-                  loading="lazy"
                 />
               </div>
             </>
