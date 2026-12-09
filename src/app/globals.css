@@ -16,14 +16,6 @@
   --color-theme: var(--theme);
 }
 
-/*
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #212121;
-    --foreground: #ffffff;
-  }
-} */
-
 .dark {
   --background: #212121;
   --foreground: #ffffff;
@@ -61,9 +53,9 @@ small {
   font-weight: 400;
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 640px) {
   h1 {
-    font-size: 38px;
+    font-size: 34px;
   }
 
   h2 {

@@ -68,7 +68,7 @@ export default function search() {
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder={t("search")}
-          className=" border border-gray focus:outline-none py-6 px-8.25 rounded-[35px] w-full block"
+          className=" border border-gray focus:outline-none py-4 px-6 sm:py-6 sm:px-8.25 rounded-[35px] w-full block"
         />
         <Search
           size={26}
@@ -77,7 +77,7 @@ export default function search() {
       </div>
 
       {results.length > 0 && (
-        <div className="relative z-1 border border-gray border-t-0 rounded-b-[35px] px-3.5 pt-8 pb-4 -mt-3 ml-[8px] w-[calc(100%-16px)]">
+        <div className="relative z-1 border border-gray border-t-0 rounded-b-[35px] px-3.5 pt-8 pb-4 -mt-2 sm:-mt-3 ml-[8px] w-[calc(100%-16px)]">
           <ul className="block">
             {results.map((item) => (
               <li key={item.imdbID}>

@@ -2,11 +2,11 @@ import Link from "next/link";
 
 const Logotipo = () => {
   return (
-    <Link href="/" className="inline-flex items-center gap-6" title="Movie APP">
+    <Link href="/" className="inline-flex items-center gap-3 sm:gap-6" title="Movie APP">
       <span>
         <svg
-          width="51"
-          height="51"
+          width="50"
+          height="50"
           viewBox="0 0 51 51"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
@@ -19,7 +19,7 @@ const Logotipo = () => {
           />
         </svg>
       </span>
-      <span className="text-theme text-[40px] font-semibold">Movie APP</span>
+      <span className="text-theme text-[22px] sm:text-[32px] lg:text-[40px] font-semibold">Movie APP</span>
     </Link>
   );
 };
