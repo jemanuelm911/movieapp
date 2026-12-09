@@ -80,6 +80,7 @@ npm install
 Criar um ficheiro `.env.local` na raiz do projeto:
 
 ```env
+OMDB_API_URL=url_api
 OMDB_API_KEY=your_api_key
 ```
 
@@ -106,20 +107,22 @@ A estrutura poderá seguir a organização abaixo:
 ```text
 movie-app/
 ├── public/
-│   └── images/
 ├── src/
 │   ├── app/
 │   │   ├── page.tsx
 │   │   ├── layout.tsx
+│   │   ├── not-found.tsx
+│   │   └── cookies/
+│   │       └── page.tsx
+│   │   └── terms/
+│   │       └── page.tsx
 │   │   └── movies/
-│   │       └── [id]/
+│   │       └── [slug]/
 │   │           └── page.tsx
 │   ├── components/
-│   ├── hooks/
-│   ├── services/
-│   ├── types/
-│   └── styles/
-├── .env.local
+│   ├── i18n/
+│   ├── service/
+│   ├── shared/
 ├── .gitignore
 ├── package.json
 ├── tsconfig.json
