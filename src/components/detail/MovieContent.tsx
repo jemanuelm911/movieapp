@@ -1,10 +1,10 @@
 import { ChevronLeft } from "lucide-react";
 import Button from "../ui/Button";
 import Avaliacao from "./Avaliacao";
-import Image from "next/image";
 import { notFound } from "next/navigation";
 import { fecthMovieDetail } from "@/service/omdb";
 import { getTranslations } from "next-intl/server";
+import ImageMovie from "./ImageMovie";
 
 export default async function MovieContent({
   params,
@@ -33,15 +33,6 @@ export default async function MovieContent({
 
     const t = await getTranslations("DetailMovie"); //expressoes
     const w = await getTranslations("Website"); //expressoes
-
-    //Por vezes a imagem retorna N/A ou vazio
-    const FALLBACK_IMG = "/img404.jpg";
-    const imgMovie =
-      !data.poster ||
-      data.poster.trim() === "" ||
-      data.poster.toUpperCase() === "N/A"
-        ? FALLBACK_IMG
-        : data.poster;
 
     return (
       <>
@@ -101,13 +92,7 @@ export default async function MovieContent({
           {data.poster && (
             <>
               <div className="order-1 lg:order-2 col-span-12 lg:col-span-4 pb-10 lg:pb-0">
-                <Image
-                  src={imgMovie}
-                  alt={data.title}
-                  width={280}
-                  height={280}
-                  className="rounded-3xl mx-auto lg:mr-0"
-                />
+                <ImageMovie {...data} />
               </div>
             </>
           )}
