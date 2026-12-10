@@ -23,6 +23,7 @@ export default async function ImageMovie(data: MovieInternalType) {
       <Image
         src={data.poster}
         alt={data.title}
+        title={data.title}
         width={280}
         height={280}
         className="rounded-3xl mx-auto lg:mr-0"
