@@ -1,21 +1,12 @@
 import MovieContent from "@/components/detail/MovieContent";
 import Loading from "@/components/ui/Loading";
-import { Metadata, ResolvingMetadata } from "next";
+import { MetadataType } from "@/shared/types/MetaDataType";
+import { Metadata } from "next";
 import { Suspense } from "react";
-
-/*
-export const metadata: Metadata = {
-  title: "Movie App - DATA COLAB",
-  description: "Frontend Challenge - DATA COLAB",
-};*/
-
-type MetadataProps = {
-  params: Promise<{ slug: string }>;
-};
 
 export async function generateMetadata({
   params,
-}: MetadataProps): Promise<Metadata> {
+}: MetadataType): Promise<Metadata> {
   const imdbID = (await params).slug;
 
   // fetch post information
@@ -26,8 +17,6 @@ export async function generateMetadata({
   searchUrl.searchParams.set("type", "movie");
 
   const post = await fetch(searchUrl).then((res) => res.json());
-
-  console.log(post.Response);
 
   if (!post.Response) {
     return {

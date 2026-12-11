@@ -84,7 +84,7 @@ export default function search() {
                 <Link
                   href={`/movies/${item.imdbID}`}
                   onClick={() => setTimeout(() => setQuery(""), 500)}
-                  className="block text-foreground p-2  hover:text-white hover:bg-gray transition-colors duration-300"
+                  className="block text-foreground p-2  hover:text-white hover:bg-gray transition-colors duration-100"
                 >
                   {item.Title} ({item.Year})
                 </Link>

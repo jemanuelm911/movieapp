@@ -5,6 +5,8 @@ import { notFound } from "next/navigation";
 import { fecthMovieDetail } from "@/service/omdb";
 import { getTranslations } from "next-intl/server";
 import ImageMovie from "./ImageMovie";
+import { time } from "console";
+import { TIMEOUT } from "dns";
 
 export default async function MovieContent({
   params,
